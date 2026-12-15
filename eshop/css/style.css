@@ -1,0 +1,29 @@
+table{
+    border: 1px solid silver;
+    width: 100%;
+}
+th, td{
+    border: 1px solid silver;
+    padding: 5px;
+}
+.admin{
+    text-align: right;
+}
+body {
+    font-family: Calibri, 'Gill Sans', 'Gill Sans MT',  'Trebuchet MS', sans-serif;
+}
+
+form div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    margin-bottom: 6px;
+}
+form label {
+    min-width: 10em;
+}
+form input {
+    box-sizing: border-box;
+    max-width: 100%;
+}
